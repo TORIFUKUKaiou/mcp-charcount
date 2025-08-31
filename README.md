@@ -41,17 +41,17 @@ args = ["--directory", "/ABSOLUTE/PATH/TO/PARENT/FOLDER/mcp-charcount", "run", "
 
 ```json
 {
-    "mcpServers": {
-        "local.mcp-charcount": {
-            "command": "uv",
-            "args": [
-                "--directory",
-                "/ABSOLUTE/PATH/TO/PARENT/FOLDER/mcp-charcount",
-                "run",
-                "src/mcp_charcount/server.py"
-            ]
-        }
+  "mcpServers": {
+    "local.mcp-charcount": {
+      "command": "/opt/homebrew/bin/uv",
+      "args": [
+        "--directory",
+        "/ABSOLUTE/PATH/TO/PARENT/FOLDER/mcp-charcount",
+        "run",
+        "src/mcp_charcount/server.py"
+      ]
     }
+  }
 }
 ```
 
