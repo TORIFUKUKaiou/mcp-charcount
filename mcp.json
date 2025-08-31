@@ -1,0 +1,8 @@
+{
+  "name": "mcp-charcount",
+  "description": "Counts characters or UTF-8 bytes in text via MCP.",
+  "version": "0.1.0",
+  "command": "uv",
+  "args": ["run", "src/mcp_charcount/server.py"],
+  "env": {}
+}
